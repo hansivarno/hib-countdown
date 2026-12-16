@@ -1,0 +1,353 @@
+# Norwegian Bokmål (Norway) translations for HIB Countdown.
+# Copyright (C) 2026 Hans Ivar Bendiksen
+# This file is distributed under the same license as the HIB Countdown
+# project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: HIB Countdown 1.0.1\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-15 00:00+0000\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Hans Ivar Bendiksen\n"
+"Language: nb_NO\n"
+"Language-Team: Bokmål\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.10.3\n"
+
+#: panel.php:59
+msgid "Access denied."
+msgstr "Ingen tilgang."
+
+#: hib-countdown.php:203
+msgid "Adjust the block in the settings sidebar."
+msgstr "Tilpass blokken i sidepanelet for innstillinger."
+
+#: product.php:37
+msgid "At the deadline"
+msgstr "Ved utløp"
+
+#: product.php:56
+msgid "Background"
+msgstr "Bakgrunn"
+
+#: product.php:57
+msgid "Background color"
+msgstr "Bakgrunnsfarge"
+
+#: product.php:48
+msgid "Bold"
+msgstr "Kraftig"
+
+#: product.php:60
+msgid "Border color"
+msgstr "Kantfarge"
+
+#: product.php:59
+msgid "Border width (px)"
+msgstr "Kantbredde (px)"
+
+#: product.php:43
+msgid "Button URL"
+msgstr "Knappelenke"
+
+#: product.php:42
+msgid "Button text before the deadline"
+msgstr "Knappetekst før utløp"
+
+#: product.php:135
+msgid ""
+"Choose a valid date and time to start the preview. Check for a skipped "
+"hour when daylight saving time begins."
+msgstr ""
+"Velg gyldig dato og tid for å starte forhåndsvisningen. Sjekk om "
+"tidspunktet faller bort ved overgang til sommertid."
+
+#: hib-countdown.php:202 panel.php:153
+msgid "Choose image"
+msgstr "Velg bilde"
+
+#: product.php:48
+msgid "Circular"
+msgstr "Sirkulær"
+
+#: product.php:47
+msgid "Classic"
+msgstr "Klassisk"
+
+#: product.php:61
+msgid "Corner radius (px)"
+msgstr "Hjørneradius (px)"
+
+#: product.php:35
+msgid "Custom labels"
+msgstr "Egne etiketter"
+
+#: panel.php:198
+msgid "Dark mode"
+msgstr "Mørk modus"
+
+#: product.php:20
+msgid "Day"
+msgstr "Dag"
+
+#: product.php:20
+msgid "Days"
+msgstr "Dager"
+
+#: product.php:41
+msgid "Description"
+msgstr "Beskrivelse"
+
+#: product.php:36
+msgid "Design"
+msgstr "Design"
+
+#: product.php:53
+msgid "Digit color"
+msgstr "Sifferfarge"
+
+#: product.php:48
+msgid "Digital"
+msgstr "Digital"
+
+#: product.php:48
+msgid "Elegant"
+msgstr "Elegant"
+
+#: product.php:80
+msgid "End button URL"
+msgstr "Knappelenke etter utløp"
+
+#: product.php:79
+msgid "End button text"
+msgstr "Knappetekst etter utløp"
+
+#: product.php:39
+msgid "End date and time"
+msgstr "Sluttdato og klokkeslett"
+
+#: product.php:78
+msgid "End message"
+msgstr "Sluttmelding"
+
+#: panel.php:211
+msgid "Erase settings when this plugin is deleted"
+msgstr "Fjern innstillingene når utvidelsen slettes"
+
+#: product.php:33 product.php:48
+msgid "Event"
+msgstr "Arrangement"
+
+#: product.php:56
+msgid "Gradient"
+msgstr "Fargeovergang"
+
+#: product.php:40
+msgid "Heading"
+msgstr "Overskrift"
+
+#: product.php:74
+msgid "Hide the entire countdown"
+msgstr "Skjul hele nedtellingen"
+
+#: product.php:21
+msgid "Hour"
+msgstr "Time"
+
+#: product.php:21
+msgid "Hours"
+msgstr "Timer"
+
+#: product.php:79
+msgid "Learn more"
+msgstr "Les mer"
+
+#: panel.php:218
+msgid "Live preview"
+msgstr "Forhåndsvisning"
+
+#: product.php:52
+msgid "Maximum digit size (px)"
+msgstr "Største sifferstørrelse (px)"
+
+#: product.php:47
+msgid "Minimal"
+msgstr "Minimal"
+
+#: product.php:22
+msgid "Minute"
+msgstr "Minutt"
+
+#: product.php:22
+msgid "Minutes"
+msgstr "Minutter"
+
+#: product.php:51
+msgid "Monospace"
+msgstr "Fast bredde"
+
+#: product.php:131
+msgid "New Year preview only. Set a date and time to publish your countdown."
+msgstr "Nyttårseksempel. Velg dato og klokkeslett for å publisere nedtellingen."
+
+#: product.php:68
+msgid "One label or two separated by a vertical bar, for example"
+msgstr "Én etikett eller to skilt med loddrett strek, for eksempel"
+
+#: panel.php:190
+msgid "Original settings restored."
+msgstr "Standardinnstillingene er gjenopprettet."
+
+#: panel.php:208
+msgid "Plugin preferences"
+msgstr "Valg for utvidelsen"
+
+#: panel.php:39
+msgid "Preview unavailable. Check your values and try again."
+msgstr "Forhåndsvisning er utilgjengelig. Sjekk verdiene og prøv igjen."
+
+#: hib-countdown.php:202
+msgid "Remove"
+msgstr "Fjern"
+
+#: product.php:75
+msgid "Replace with other content"
+msgstr "Erstatt med annet innhold"
+
+#: product.php:81
+msgid "Replacement content"
+msgstr "Erstatningsinnhold"
+
+#: panel.php:225
+msgid "Restore defaults"
+msgstr "Gjenopprett standardvalg"
+
+#: panel.php:40
+msgid "Restore the original settings?"
+msgstr "Gjenopprette de opprinnelige innstillingene?"
+
+#: product.php:47
+msgid "Retro Flip Clock"
+msgstr "Retro flippklokke"
+
+#: product.php:51
+msgid "Sans serif"
+msgstr "Grotesk"
+
+#: panel.php:224
+msgid "Save changes"
+msgstr "Lagre endringer"
+
+#: product.php:23
+msgid "Second"
+msgstr "Sekund"
+
+#: product.php:58
+msgid "Second gradient color"
+msgstr "Andre farge i overgangen"
+
+#: product.php:23
+msgid "Seconds"
+msgstr "Sekunder"
+
+#: product.php:51
+msgid "Serif"
+msgstr "Antikva"
+
+#: panel.php:179
+msgid "Settings"
+msgstr "Innstillinger"
+
+#: panel.php:190
+msgid "Settings saved."
+msgstr "Innstillingene er lagret."
+
+#: product.php:75
+msgid "Show a button"
+msgstr "Vis en knapp"
+
+#: product.php:75
+msgid "Show a message"
+msgstr "Vis en melding"
+
+#: product.php:171
+msgid "Show countdown"
+msgstr "Vis nedtelling"
+
+#: product.php:171
+msgid "Show end date"
+msgstr "Vis sluttdato"
+
+#: product.php:74
+msgid "Show zero"
+msgstr "Vis null"
+
+#: product.php:56
+msgid "Solid"
+msgstr "Ensfarget"
+
+#: product.php:62
+msgid "Space between tiles (px)"
+msgstr "Avstand mellom flisene (px)"
+
+#: product.php:55
+msgid "Text color"
+msgstr "Tekstfarge"
+
+#: product.php:78 product.php:173
+msgid "The countdown has ended."
+msgstr "Nedtellingen er ferdig."
+
+#: product.php:51
+msgid "Theme"
+msgstr "Tema"
+
+#: product.php:54
+msgid "Tile color"
+msgstr "Flisfarge"
+
+#: product.php:153
+msgid "Time remaining"
+msgstr "Tid igjen"
+
+#: product.php:34
+msgid "Time units"
+msgstr "Tidsenheter"
+
+#: product.php:56
+msgid "Transparent"
+msgstr "Gjennomsiktig"
+
+#: product.php:51
+msgid "Typeface"
+msgstr "Skrifttype"
+
+#: panel.php:196
+msgid "User guide"
+msgstr "Brukerveiledning"
+
+#: product.php:39
+msgid "Uses the WordPress time zone. The deadline is the same for every visitor."
+msgstr "Bruker tidssonen i WordPress. Fristen er den samme for alle besøkende."
+
+#: product.php:19
+msgid "Week"
+msgstr "Uke"
+
+#: product.php:19
+msgid "Weeks"
+msgstr "Uker"
+
+#: product.php:72
+msgid "When time runs out"
+msgstr "Når tiden er ute"
+
+#: product.php:81
+msgid "Write a text with line breaks. It replaces the heading, timer and button."
+msgstr "Skriv tekst med linjeskift. Den erstatter overskrift, nedtelling og knapp."
+

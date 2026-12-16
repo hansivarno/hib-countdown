@@ -1,0 +1,349 @@
+# Translations template for HIB Countdown.
+# Copyright (C) 2026 Hans Ivar Bendiksen
+# This file is distributed under the same license as the HIB Countdown
+# project.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: HIB Countdown 1.0.1\n"
+"Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
+"POT-Creation-Date: 2026-12-15 00:00+0000\n"
+"PO-Revision-Date: 2026-12-15 00:00+0000\n"
+"Last-Translator: Hans Ivar Bendiksen\n"
+"Language-Team: Bokmål\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.10.3\n"
+
+#: panel.php:59
+msgid "Access denied."
+msgstr ""
+
+#: hib-countdown.php:203
+msgid "Adjust the block in the settings sidebar."
+msgstr ""
+
+#: product.php:37
+msgid "At the deadline"
+msgstr ""
+
+#: product.php:56
+msgid "Background"
+msgstr ""
+
+#: product.php:57
+msgid "Background color"
+msgstr ""
+
+#: product.php:48
+msgid "Bold"
+msgstr ""
+
+#: product.php:60
+msgid "Border color"
+msgstr ""
+
+#: product.php:59
+msgid "Border width (px)"
+msgstr ""
+
+#: product.php:43
+msgid "Button URL"
+msgstr ""
+
+#: product.php:42
+msgid "Button text before the deadline"
+msgstr ""
+
+#: product.php:135
+msgid ""
+"Choose a valid date and time to start the preview. Check for a skipped "
+"hour when daylight saving time begins."
+msgstr ""
+
+#: hib-countdown.php:202 panel.php:153
+msgid "Choose image"
+msgstr ""
+
+#: product.php:48
+msgid "Circular"
+msgstr ""
+
+#: product.php:47
+msgid "Classic"
+msgstr ""
+
+#: product.php:61
+msgid "Corner radius (px)"
+msgstr ""
+
+#: product.php:35
+msgid "Custom labels"
+msgstr ""
+
+#: panel.php:198
+msgid "Dark mode"
+msgstr ""
+
+#: product.php:20
+msgid "Day"
+msgstr ""
+
+#: product.php:20
+msgid "Days"
+msgstr ""
+
+#: product.php:41
+msgid "Description"
+msgstr ""
+
+#: product.php:36
+msgid "Design"
+msgstr ""
+
+#: product.php:53
+msgid "Digit color"
+msgstr ""
+
+#: product.php:48
+msgid "Digital"
+msgstr ""
+
+#: product.php:48
+msgid "Elegant"
+msgstr ""
+
+#: product.php:80
+msgid "End button URL"
+msgstr ""
+
+#: product.php:79
+msgid "End button text"
+msgstr ""
+
+#: product.php:39
+msgid "End date and time"
+msgstr ""
+
+#: product.php:78
+msgid "End message"
+msgstr ""
+
+#: panel.php:211
+msgid "Erase settings when this plugin is deleted"
+msgstr ""
+
+#: product.php:33 product.php:48
+msgid "Event"
+msgstr ""
+
+#: product.php:56
+msgid "Gradient"
+msgstr ""
+
+#: product.php:40
+msgid "Heading"
+msgstr ""
+
+#: product.php:74
+msgid "Hide the entire countdown"
+msgstr ""
+
+#: product.php:21
+msgid "Hour"
+msgstr ""
+
+#: product.php:21
+msgid "Hours"
+msgstr ""
+
+#: product.php:79
+msgid "Learn more"
+msgstr ""
+
+#: panel.php:218
+msgid "Live preview"
+msgstr ""
+
+#: product.php:52
+msgid "Maximum digit size (px)"
+msgstr ""
+
+#: product.php:47
+msgid "Minimal"
+msgstr ""
+
+#: product.php:22
+msgid "Minute"
+msgstr ""
+
+#: product.php:22
+msgid "Minutes"
+msgstr ""
+
+#: product.php:51
+msgid "Monospace"
+msgstr ""
+
+#: product.php:131
+msgid "New Year preview only. Set a date and time to publish your countdown."
+msgstr ""
+
+#: product.php:68
+msgid "One label or two separated by a vertical bar, for example"
+msgstr ""
+
+#: panel.php:190
+msgid "Original settings restored."
+msgstr ""
+
+#: panel.php:208
+msgid "Plugin preferences"
+msgstr ""
+
+#: panel.php:39
+msgid "Preview unavailable. Check your values and try again."
+msgstr ""
+
+#: hib-countdown.php:202
+msgid "Remove"
+msgstr ""
+
+#: product.php:75
+msgid "Replace with other content"
+msgstr ""
+
+#: product.php:81
+msgid "Replacement content"
+msgstr ""
+
+#: panel.php:225
+msgid "Restore defaults"
+msgstr ""
+
+#: panel.php:40
+msgid "Restore the original settings?"
+msgstr ""
+
+#: product.php:47
+msgid "Retro Flip Clock"
+msgstr ""
+
+#: product.php:51
+msgid "Sans serif"
+msgstr ""
+
+#: panel.php:224
+msgid "Save changes"
+msgstr ""
+
+#: product.php:23
+msgid "Second"
+msgstr ""
+
+#: product.php:58
+msgid "Second gradient color"
+msgstr ""
+
+#: product.php:23
+msgid "Seconds"
+msgstr ""
+
+#: product.php:51
+msgid "Serif"
+msgstr ""
+
+#: panel.php:179
+msgid "Settings"
+msgstr ""
+
+#: panel.php:190
+msgid "Settings saved."
+msgstr ""
+
+#: product.php:75
+msgid "Show a button"
+msgstr ""
+
+#: product.php:75
+msgid "Show a message"
+msgstr ""
+
+#: product.php:171
+msgid "Show countdown"
+msgstr ""
+
+#: product.php:171
+msgid "Show end date"
+msgstr ""
+
+#: product.php:74
+msgid "Show zero"
+msgstr ""
+
+#: product.php:56
+msgid "Solid"
+msgstr ""
+
+#: product.php:62
+msgid "Space between tiles (px)"
+msgstr ""
+
+#: product.php:55
+msgid "Text color"
+msgstr ""
+
+#: product.php:78 product.php:173
+msgid "The countdown has ended."
+msgstr ""
+
+#: product.php:51
+msgid "Theme"
+msgstr ""
+
+#: product.php:54
+msgid "Tile color"
+msgstr ""
+
+#: product.php:153
+msgid "Time remaining"
+msgstr ""
+
+#: product.php:34
+msgid "Time units"
+msgstr ""
+
+#: product.php:56
+msgid "Transparent"
+msgstr ""
+
+#: product.php:51
+msgid "Typeface"
+msgstr ""
+
+#: panel.php:196
+msgid "User guide"
+msgstr ""
+
+#: product.php:39
+msgid "Uses the WordPress time zone. The deadline is the same for every visitor."
+msgstr ""
+
+#: product.php:19
+msgid "Week"
+msgstr ""
+
+#: product.php:19
+msgid "Weeks"
+msgstr ""
+
+#: product.php:72
+msgid "When time runs out"
+msgstr ""
+
+#: product.php:81
+msgid "Write a text with line breaks. It replaces the heading, timer and button."
+msgstr ""
+
