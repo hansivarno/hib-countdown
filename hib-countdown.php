@@ -3,7 +3,7 @@
  * Plugin Name: HIB Countdown
  * Plugin URI: https://www.hansivar.no/hib-countdown.html
  * Description: Add a countdown timer or flip clock for an event. Set one deadline and choose what appears when time runs out.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Author: Hans Ivar Bendiksen
  * Author URI: https://www.hansivar.no/
  * License: GPL-2.0-or-later
@@ -22,7 +22,7 @@ defined( 'ABSPATH' ) || exit;
 
 const SLUG        = 'hib-countdown';
 const TITLE       = 'HIB Countdown';
-const VERSION     = '1.0.1';
+const VERSION     = '1.0.2';
 const DIR         = __DIR__ . '/';
 const OPTION      = 'hib_countdown_options';
 const BLOCK       = 'hib/countdown';

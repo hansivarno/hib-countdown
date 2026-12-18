@@ -6,7 +6,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: HIB Countdown 1.0.1\n"
+"Project-Id-Version: HIB Countdown 1.0.2\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-12-15 00:00+0000\n"
 "PO-Revision-Date: 2026-12-15 00:00+0000\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.10.3\n"
 
-#: panel.php:59
+#: panel.php:61 sharing.php:76
 msgid "Access denied."
 msgstr ""
 
@@ -63,7 +63,7 @@ msgid ""
 "hour when daylight saving time begins."
 msgstr ""
 
-#: hib-countdown.php:202 panel.php:153
+#: hib-countdown.php:202 panel.php:155
 msgid "Choose image"
 msgstr ""
 
@@ -83,7 +83,7 @@ msgstr ""
 msgid "Custom labels"
 msgstr ""
 
-#: panel.php:198
+#: panel.php:200
 msgid "Dark mode"
 msgstr ""
 
@@ -131,7 +131,7 @@ msgstr ""
 msgid "End message"
 msgstr ""
 
-#: panel.php:211
+#: panel.php:213
 msgid "Erase settings when this plugin is deleted"
 msgstr ""
 
@@ -159,11 +159,15 @@ msgstr ""
 msgid "Hours"
 msgstr ""
 
+#: sharing.php:173
+msgid "I am authorized and agree to share this domain for this plugin."
+msgstr ""
+
 #: product.php:79
 msgid "Learn more"
 msgstr ""
 
-#: panel.php:218
+#: panel.php:220
 msgid "Live preview"
 msgstr ""
 
@@ -191,20 +195,32 @@ msgstr ""
 msgid "New Year preview only. Set a date and time to publish your countdown."
 msgstr ""
 
+#: sharing.php:145
+msgid "Nothing was sent. Check the domain and your consent."
+msgstr ""
+
 #: product.php:68
 msgid "One label or two separated by a vertical bar, for example"
 msgstr ""
 
-#: panel.php:190
+#: panel.php:192
 msgid "Original settings restored."
 msgstr ""
 
-#: panel.php:208
+#: panel.php:210
 msgid "Plugin preferences"
 msgstr ""
 
-#: panel.php:39
+#: panel.php:41
 msgid "Preview unavailable. Check your values and try again."
+msgstr ""
+
+#: sharing.php:177
+msgid "Privacy policy"
+msgstr ""
+
+#: sharing.php:149
+msgid "Removal could not be confirmed. Please try again."
 msgstr ""
 
 #: hib-countdown.php:202
@@ -219,11 +235,11 @@ msgstr ""
 msgid "Replacement content"
 msgstr ""
 
-#: panel.php:225
+#: panel.php:227
 msgid "Restore defaults"
 msgstr ""
 
-#: panel.php:40
+#: panel.php:42
 msgid "Restore the original settings?"
 msgstr ""
 
@@ -235,7 +251,7 @@ msgstr ""
 msgid "Sans serif"
 msgstr ""
 
-#: panel.php:224
+#: panel.php:226
 msgid "Save changes"
 msgstr ""
 
@@ -255,12 +271,36 @@ msgstr ""
 msgid "Serif"
 msgstr ""
 
-#: panel.php:179
+#: panel.php:181
 msgid "Settings"
 msgstr ""
 
-#: panel.php:190
+#: panel.php:192
 msgid "Settings saved."
+msgstr ""
+
+#: sharing.php:174
+msgid "Share once"
+msgstr ""
+
+#: sharing.php:154
+msgid "Share your website with HIB Tools (optional)"
+msgstr ""
+
+#: sharing.php:167
+msgid "Shared once. No ongoing tracking. Expires on"
+msgstr ""
+
+#: sharing.php:148
+msgid "Sharing could not be confirmed."
+msgstr ""
+
+#: sharing.php:157
+msgid "Sharing requires a public domain name."
+msgstr ""
+
+#: sharing.php:146
+msgid "Sharing stopped. Your submission has been removed."
 msgstr ""
 
 #: product.php:75
@@ -279,6 +319,14 @@ msgstr ""
 msgid "Show end date"
 msgstr ""
 
+#: sharing.php:171
+msgid ""
+"Show the developer where this plugin is used. Send the domain above, "
+"plugin ID and a random removal key once to plugins.hansivar.no. Only HIB "
+"administrators can see the submission. No publication or visitor "
+"tracking."
+msgstr ""
+
 #: product.php:74
 msgid "Show zero"
 msgstr ""
@@ -291,12 +339,24 @@ msgstr ""
 msgid "Space between tiles (px)"
 msgstr ""
 
+#: sharing.php:165
+msgid ""
+"Status unknown. Use the removal button to cancel any submission before "
+"trying again."
+msgstr ""
+
 #: product.php:55
 msgid "Text color"
 msgstr ""
 
 #: product.php:78 product.php:173
 msgid "The countdown has ended."
+msgstr ""
+
+#: sharing.php:172
+msgid ""
+"The submission expires after 90 days. You can delete it here sooner. "
+"Uninstalling does not withdraw it. All features work without sharing."
 msgstr ""
 
 #: product.php:51
@@ -323,7 +383,7 @@ msgstr ""
 msgid "Typeface"
 msgstr ""
 
-#: panel.php:196
+#: panel.php:198
 msgid "User guide"
 msgstr ""
 
@@ -343,7 +403,15 @@ msgstr ""
 msgid "When time runs out"
 msgstr ""
 
+#: sharing.php:169
+msgid "Withdraw and delete submission"
+msgstr ""
+
 #: product.php:81
 msgid "Write a text with line breaks. It replaces the heading, timer and button."
+msgstr ""
+
+#: sharing.php:147
+msgid "Your website was shared privately with HIB Tools."
 msgstr ""
 
